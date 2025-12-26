@@ -1,0 +1,23 @@
+<!-- 17. Add interactivity using event listeners (addEventListener, removeEventListener) for mouse/keyboard event. -->
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="btn">Click Me</button>
+<p id="text">Press any key</p>
+
+<script>
+    
+    document.getElementById("btn").addEventListener("click", function () {
+        document.getElementById("text").innerHTML = "Button Clicked!";
+    });
+
+    document.addEventListener("keydown", function (e) {
+        document.getElementById("text").innerHTML = "Key: " + e.key;
+    });
+</script>
+
+</body>
+</html>
+

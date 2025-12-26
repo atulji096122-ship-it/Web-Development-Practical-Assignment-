@@ -1,0 +1,39 @@
+<!-- 14. Handle HTML form validation using JavaScript events like onsubmit, oninput, and use alert() for feedback. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+
+<form onsubmit="return validateForm()">
+    Name: <input type="text" id="name" oninput="checkName()"><br><br>
+    Password: <input type="password" id="pass"><br><br>
+    <input type="submit" value="Submit">
+</form>
+
+<script>
+function checkName() {
+    let name = document.getElementById("name").value;
+    if (name === "") {
+        alert("Name cannot be empty");
+    }
+}
+
+function validateForm() {
+    let name = document.getElementById("name").value;
+    let pass = document.getElementById("pass").value;
+
+    if (name === "" || pass === "") {
+        alert("All fields are required");
+        return false;
+    }
+
+    alert("Form submitted successfully!");
+    return true;
+}
+</script>
+
+</body>
+</html>

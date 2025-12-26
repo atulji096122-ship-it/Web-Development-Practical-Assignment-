@@ -1,0 +1,41 @@
+<!-- 16. Show or hide HTML elements using JavaScript and toggle CSS classes dynamically. -->
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Show / Hide & Toggle Class</title>
+    <style>
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 10px 0;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        .hide {
+            display: none;
+        }
+
+        .active {
+            background-color: lightgreen;
+            color: black;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div id="myBox" class="box">Hello Box</div>
+    <button onclick="toggleBox()">Show / Hide</button>
+    <button onclick="toggleClass()">Toggle Color</button>
+    <script>
+        function toggleBox() {
+            document.getElementById("myBox").classList.toggle("hide");
+        }
+        function toggleClass() {
+            document.getElementById("myBox").classList.toggle("active");
+        }
+    </script>
+
+</body>
+</html>

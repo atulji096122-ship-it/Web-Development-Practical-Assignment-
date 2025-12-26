@@ -1,0 +1,36 @@
+<!-- 18. Create and manipulate elements using JavaScript: append, remove, or modify child nodes. -->
+ <!DOCTYPE html>
+<html>
+<body>
+
+<h3>My List</h3>
+<ul id="list"></ul>
+
+<button onclick="addItem()">Add Item</button>
+<button onclick="changeItem()">Change First Item</button>
+<button onclick="removeItem()">Remove Last Item</button>
+
+<script>
+    function addItem() {
+        let li = document.createElement("li");   // create element
+        li.innerHTML = "New Item";
+        document.getElementById("list").appendChild(li); // append
+    }
+
+    function changeItem() {
+        let list = document.getElementById("list");
+        if (list.firstChild) {
+            list.firstChild.innerHTML = "Item Changed"; // modify
+        }
+    }
+
+    function removeItem() {
+        let list = document.getElementById("list");
+        if (list.lastChild) {
+            list.removeChild(list.lastChild); // remove
+        }
+    }
+</script>
+
+</body>
+</html>

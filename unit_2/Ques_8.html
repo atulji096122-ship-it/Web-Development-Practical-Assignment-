@@ -1,0 +1,46 @@
+<!-- Question 8: Demonstrate the use of different CSS selectors (class, id, descendant, group, universal). -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question no_8</title>
+    <style>
+        /* Universal Selector */
+        * {
+            color: crimson;
+            background-color: aqua;
+        }
+
+        /* Class Selector */
+        .class_selector {
+            color: rgb(72, 2, 74);
+            text-align: center;
+            background-color: blueviolet;
+        }
+
+        /* ID Selector */
+        #paragraph {
+            background-color: aquamarine;
+        }
+
+        /* Grouping Selector */
+        h2, p {
+            font-size: 27px;
+            font-family: sans-serif;
+            font-weight: 1000;
+        }
+    </style>
+</head>
+<body>
+    <h1>WELCOME</h1>
+    <h2 class="class_selector">Web Development</h2>
+
+    <p id="paragraph">
+        In web Development there are three language.
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </p>
+</body>
+</html>

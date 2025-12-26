@@ -1,0 +1,73 @@
+<!-- Question 9: Create a responsive web page using media queries and mobile-first design with flexible units. -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Question_9</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            padding: 1rem;
+        }
+
+        header {
+            background-color: pink;
+            color: chocolate;
+            padding: 1rem;
+            text-align: center;
+            border-radius: 0.5rem;
+        }
+
+        .container {
+            margin-top: 1rem;
+        }
+
+        .box {
+            background-color: aqua;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 0.5rem;
+        }
+
+        /* Media Query for larger screens */
+        @media (min-width: 600px) {
+            .container {
+                display: flex;
+                gap: 1rem;
+            }
+
+            .box {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>this is my responsive webpage</h1>
+        <p>Hi I am Atul kumar Pandit and this page is created by me.</p>
+    </header>
+
+    <div class="container">
+        <div class="box">
+            <h2>first div</h2>
+            <p>i want to explore the world.</p>
+            <img src="image.jpg" alt="image is not loaded">
+        </div>
+
+        <div class="box">
+            <h2>second div</h2>
+            <p>I want to explore the world with my soulmate</p>
+            <img src="image2.jpg" alt="Image is not loaded.">
+        </div>
+    </div>
+
+</body>
+</html>

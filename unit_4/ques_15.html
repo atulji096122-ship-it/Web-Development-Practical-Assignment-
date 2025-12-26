@@ -1,0 +1,23 @@
+<!-- 15. Demonstrate DOM manipulation using getElementById(), querySelector(), and innerHTML. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+</head>
+<body>
+
+    <h2 id="title">Hello World</h2>
+    <p class="msg">This is a message</p>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <script>
+        function changeText() {
+            document.getElementById("title").innerHTML = "Hello JavaScript";
+            document.querySelector(".msg").innerHTML = "DOM Manipulation Done!";
+        }
+    </script>
+
+</body>
+</html>

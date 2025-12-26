@@ -1,0 +1,107 @@
+<!-- Write JavaScript to demonstrate conditional statements and looping (for, while, do…while) -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Example of IF</title>
+    </head>
+    <body>
+        <h1>
+            ex of if:
+        </h1>
+        <!-- write a program to check if the age is greater than 18 print eligible foe voting. -->
+        <script>
+            var name="Atul kumar";
+            document.write("Name:"+name+"<br>");
+            var age="19";
+            document.write("Age:"+age+"<br>");
+            if(age>=18){
+                document.write("your age is"+age+", so your are eligible for voting.");
+            }
+        </script>
+
+        <!-- write a program if the age is greater than 18 print eligible for voting otherwise print not eligible. -->
+         <script>
+            var name="ansh kumar";
+            document.write("Name:"+name+"<br>");
+            var age="15";
+            document.write("Age:"+age+"<br>");
+            if(age>=18){
+                document.write("your age is"+age+", so your are eligible for voting.");
+            }
+            else{
+                document.write("your age is"+age+", so you are not eligible for voting.<br>");
+            }
+         </script>
+         <!-- write a program to find the gretest number among the three number. -->
+          <script>
+            var a=2;
+            var b=3;
+            var c=7;
+            document.write("a="+a+"<br>");
+            document.write("b="+b+"<br>");
+            document.write("c="+c+"<br>");
+
+            if(a>=b){
+                if(a>=c){
+                    document.write(a+"is greatest among three number.<br>");
+                } else{
+                    document.write(c+"is greatest among three numbers.<br>");
+                }
+            } else{
+                if (b>=c){
+                    document.write(b+"is greatest among the three numbers.<br>");
+                }else{
+                    document.write(c+"is greatest among the three numbers.<br>");
+                }
+            }
+
+          </script>
+
+          <!-- write a program to print the grade as per the following. -->
+           <script>
+            var name="Atul kumar";
+            document.write("name"+name+"<br>");
+            var marks=64;
+            document.write("marks:"+marks+"<br>")
+            if (marks >70 && marks <= 100){
+                document.write("you got Grade=A<br>");
+            }else if(marks >60 && marks <=70){
+                document.write("you got Grade=B<br>");
+            }else if(marks >50 && marks<=40){
+                document.write("you got Grade=C<br>");
+            }else{
+                document.write("you got Grade=D<br>");
+            }
+
+
+            
+            // write a program to print sum of 10 numbers using for loop.
+            let sum=0;
+            for(let i=1 ; i<=10 ; i++){
+                sum=sum+i;
+            }
+            document.write("<br>"+sum);
+
+            //write a program to print sum of 100 numbers using while loop.
+            let sum2=0;
+            let i=1;
+            while(i!=100){
+                sum2=sum2+i;
+                i++;
+            }
+            document.write("<br>"+sum2);
+
+            //write a program to print sum of 1000 numbers using do-while loop.
+            let sum3=0;
+            let j=1;
+            do{
+                sum3=sum3+j;
+                j++
+            }while(j!=1000);
+            document.write("<br>"+sum3);
+
+           </script>
+
+    </body>
+</html>
